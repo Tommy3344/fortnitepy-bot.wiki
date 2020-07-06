@@ -1,0 +1,1 @@
+just mixing different fortnite bot codes into fortnitepy and seeing how successful i am
